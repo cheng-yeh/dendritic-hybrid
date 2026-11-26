@@ -1,0 +1,52 @@
+{
+ "bins": [
+  {
+   "lo": 0,
+   "hi": 0.05,
+   "n_pixels": 62,
+   "mean_abs_w": 0.3508476739276436
+  },
+  {
+   "lo": 0.05,
+   "hi": 0.2,
+   "n_pixels": 107,
+   "mean_abs_w": 0.3332804598735552
+  },
+  {
+   "lo": 0.2,
+   "hi": 0.5,
+   "n_pixels": 200,
+   "mean_abs_w": 0.2713393571526135
+  },
+  {
+   "lo": 0.5,
+   "hi": 0.8,
+   "n_pixels": 273,
+   "mean_abs_w": 0.20280725563006785
+  },
+  {
+   "lo": 0.8,
+   "hi": 1.0,
+   "n_pixels": 142,
+   "mean_abs_w": 0.16903452563070942
+  }
+ ],
+ "acc": {
+  "clean": 89.15,
+  "noise_0.25": 60.59,
+  "noise_0.5": 28.49,
+  "noise_0.75": 16.98,
+  "noise_1.0": 13.35,
+  "shift_1": 82.37,
+  "shift_2": 64.04,
+  "pruned_clean": 88.65,
+  "pruned_noise_0.25": 72.66,
+  "pruned_noise_0.5": 44.99,
+  "pruned_noise_0.75": 29.99,
+  "pruned_noise_1.0": 23.15,
+  "pruned_shift_1": 82.42,
+  "pruned_shift_2": 67.42
+ },
+ "share_pruned": 0.1595458984375,
+ "n_rare_pixels": 143
+}

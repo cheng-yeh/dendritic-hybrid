@@ -1,0 +1,11 @@
+--- a/codes_/opt.py
++++ b/codes_/opt.py
+@@ -1029,7 +1029,7 @@
+             train_loss = loss_fn(y_batch_train, train_logits)
+             running_train_loss += train_loss.cpu().detach().numpy()
+             # Update the progbar
+-            progBar.update(step, values=[('train_loss', train_loss)])
++            progBar.update(step, values=[('train_loss', float(train_loss))])
+ 
+             # Backward pass
+             model.zero_grad()

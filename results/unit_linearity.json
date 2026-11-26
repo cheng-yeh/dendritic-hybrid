@@ -1,0 +1,18 @@
+{
+ "share_of_output_a_straight_line_explains_percent": {
+  "linear": 100.0,
+  "LeakyReLU 0.1, symmetric range": 85.7,
+  "ReLU, symmetric range": 80.0,
+  "NaCaK, -46 to 36 mV": 98.4,
+  "NaCaK, -70 to 50 mV": 99.1,
+  "conductance dendrite, excitation 0 to 5 leaks": 81.1,
+  "logistic (synaptic mapping), argument -4 to 4": 96.7
+ },
+ "nacak_slope": {
+  "min": 0.36,
+  "max": 0.8,
+  "at_rest": 0.44,
+  "mean_-46_to_36_mV": 0.5,
+  "signal_left_after_6_stages_percent": 1.6
+ }
+}

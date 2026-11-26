@@ -1,0 +1,28 @@
+{
+ "hybrid_lrelu_free": {
+  "clean": [
+   89.15,
+   3
+  ],
+  "all pixels": [
+   28.79,
+   3
+  ],
+  "rare pixels only": [
+   70.11,
+   3
+  ],
+  "other pixels only": [
+   48.06,
+   3
+  ],
+  "background of each image": [
+   37.66,
+   3
+  ],
+  "object of each image": [
+   79.39,
+   3
+  ]
+ }
+}

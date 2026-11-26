@@ -1,0 +1,6 @@
+{"act": "lrelu", "k": 1, "trial": 0, "test_acc": 0.8004999756813049, "epochs": 1636, "protocol": "original", "seconds": 42.2}
+{"act": "lrelu", "k": 1, "trial": 1, "test_acc": 0.7839999794960022, "epochs": 2000, "protocol": "original", "seconds": 43.7}
+{"act": "lrelu", "k": 1, "trial": 2, "test_acc": 0.8130000233650208, "epochs": 2000, "protocol": "original", "seconds": 43.3}
+{"act": "nacak", "k": 1, "trial": 0, "test_acc": 0.8295000195503235, "epochs": 2000, "protocol": "original", "seconds": 141.7}
+{"act": "nacak", "k": 1, "trial": 1, "test_acc": 0.8295000195503235, "epochs": 2000, "protocol": "original", "seconds": 144.8}
+{"act": "nacak", "k": 1, "trial": 2, "test_acc": 0.8084999918937683, "epochs": 2000, "protocol": "original", "seconds": 142.4}
